@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <!-- Background squircle -->
+  <rect width="512" height="512" rx="128" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="none" stroke="rgba(6, 182, 212, 0.2)" stroke-width="8"/>
+  
+  <!-- Sparkle & Wand / Lens Icon -->
+  <g transform="translate(106, 106)">
+    <!-- Central Shutter & Aperture Diamond -->
+    <path d="M150 20 L280 150 L150 280 L20 150 Z" fill="none" stroke="url(#glow)" stroke-width="24" stroke-linejoin="round"/>
+    
+    <!-- Sun / Sparkle Rays -->
+    <circle cx="150" cy="150" r="48" fill="url(#glow)"/>
+    <path d="M150 40 L150 0 M150 260 L150 300 M40 150 L0 150 M260 150 L300 150" stroke="url(#glow)" stroke-width="20" stroke-linecap="round"/>
+    
+    <!-- Mini star sparkles -->
+    <path d="M250 50 L256 68 L274 74 L256 80 L250 98 L244 80 L226 74 L244 68 Z" fill="#38bdf8"/>
+    <path d="M50 230 L54 242 L66 246 L54 250 L50 262 L46 250 L34 246 L46 242 Z" fill="#34d399"/>
+  </g>
+</svg>

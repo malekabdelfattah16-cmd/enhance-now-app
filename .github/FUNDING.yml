@@ -1,0 +1,7 @@
+# GitHub Sponsor / Donate button configuration
+# Points the repository's ❤️ Sponsor button directly to the Vodafone Cash #donate section in README.md.
+
+custom: ["https://github.com/malekabdelfattah16-cmd/enhance-now#donate"]
+# github: [malekabdelfattah16-cmd]
+# buy_me_a_coffee: your_username
+# ko_fi: your_username

@@ -1,0 +1,82 @@
+{
+  "name": "enhance-now",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Batch photo enhancer with on-device processing and ZIP export",
+  "main": "electron/main.cjs",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "node -e \"const fs=require('node:fs'); for (const p of ['dist','dist-ssr','dist_electron','dist_android','dist_ios','android','ios','assets','build','coverage','.vite']) fs.rmSync(p,{recursive:true,force:true})\"",
+    "lint": "tsc --noEmit",
+    "build:exe": "vite build && electron-builder --win --x64 --publish never"
+  },
+  "build": {
+    "appId": "com.enhancenow.app",
+    "productName": "Enhance Now",
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "malekabdelfattah16-cmd",
+        "repo": "enhance-now"
+      }
+    ],
+    "directories": {
+      "output": "dist_electron"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "public/pwa-512x512.png",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "public/pwa-512x512.png"
+    }
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.6.2",
+    "@capacitor/filesystem": "^8.1.5",
+    "@capacitor/share": "^8.0.3",
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "electron-updater": "^6.6.2",
+    "jszip": "^3.10.2",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2"
+  },
+  "overrides": {
+    "minimatch": "^11.0.9",
+    "@electron/asar": {
+      "minimatch": "^3.1.5"
+    },
+    "dir-compare": {
+      "minimatch": "^3.1.5"
+    },
+    "filelist": {
+      "minimatch": "^5.1.9"
+    },
+    "glob": {
+      "minimatch": "^3.1.5"
+    }
+  }
+}
