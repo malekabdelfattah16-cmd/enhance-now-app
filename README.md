@@ -39,20 +39,14 @@ Photo enhancement happens on the user's device. Enhance Now does not upload phot
 
 ## Development
 
-Node.js 22 or newer is required.
+Requires Node.js 22.
 
 ```sh
-npm ci
+npm ci --legacy-peer-deps
 npm run dev
 ```
 
-```sh
-npm run lint
-npm run build
-npm run build:exe
-```
-
-Release packages are currently built and uploaded manually.
+Run `npm run lint` for the TypeScript check and `npm run build` for a production web build. Desktop, Android, and iOS release packages are built and uploaded manually; new releases are not produced automatically.
 
 ## Support
 
