@@ -1,6 +1,6 @@
 {
   "id": "/",
-  "name": "Enhance Now - Eco Batch Photo Enhancer",
+  "name": "Enhance Now - Batch Photo Enhancer",
   "short_name": "EnhanceNow",
   "description": "Batch photo enhancer with on-device processing, editable presets, before-and-after comparison, and ZIP export.",
   "start_url": "/",

@@ -23,10 +23,10 @@ export type UpdateStatus =
 const AUTO_UPDATE_STORAGE_KEY = 'enhance_now_auto_update';
 const RELOAD_GUARD_KEY = 'enhance_now_reloaded_build';
 const REMOTE_WEB_URL = 'https://enhance-now.vercel.app';
-const RELEASES_URL = 'https://github.com/malekabdelfattah16-cmd/enhance-now/releases';
-const RELEASES_PATH = '/malekabdelfattah16-cmd/enhance-now/releases';
+const RELEASES_URL = 'https://github.com/malekabdelfattah16-cmd/enhance-now-app/releases';
+const RELEASES_PATH = '/malekabdelfattah16-cmd/enhance-now-app/releases';
 const GITHUB_LATEST_RELEASE_API =
-  'https://api.github.com/repos/malekabdelfattah16-cmd/enhance-now/releases/latest';
+  'https://api.github.com/repos/malekabdelfattah16-cmd/enhance-now-app/releases/latest';
 const CHECK_INTERVAL_MS = 15 * 60 * 1000;
 const VISIBILITY_THROTTLE_MS = 5 * 60 * 1000;
 

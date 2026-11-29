@@ -49,7 +49,7 @@ export const Header: React.FC<HeaderProps> = ({
             Enhance Now
           </span>
           <span className="text-[11px] text-slate-400 font-normal leading-none whitespace-nowrap">
-            Eco Batch Photo Studio
+            Batch Photo Studio
           </span>
         </div>
       </div>
