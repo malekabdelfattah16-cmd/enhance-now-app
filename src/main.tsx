@@ -1,7 +1,11 @@
 import {createRoot} from 'react-dom/client';
 import {Capacitor} from '@capacitor/core';
+import {inject} from '@vercel/analytics';
 import App from './App.tsx';
 import './index.css';
+
+// Initialize Vercel Analytics
+inject();
 
 // Register Service Worker for web PWA only (skip on Electron file:// and Capacitor Android APK)
 if (
